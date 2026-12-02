@@ -33,8 +33,8 @@ Python 3.12와 Poetry가 필요합니다. 아래 명령은 저장소 루트에�
 ### 1. 환경 준비
 
 ```bash
-git clone https://github.com/leehyeoksu/fastapi.git
-cd fastapi
+git clone https://github.com/chultaeji/Refine-AI.git
+cd Refine-AI
 poetry install --no-root
 ```
 

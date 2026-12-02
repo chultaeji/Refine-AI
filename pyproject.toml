@@ -2,7 +2,7 @@
 name = "fastapi_practice"
 version = "1"
 description = "start"
-authors = ["hyeoksulee <dlgurtn112@khu.ac.kr>"]
+authors = ["hyeoksulee <dlgurtn112@khu.ac.kr>", "chultaeji"]
 readme = "README.md"
 
 [tool.poetry.dependencies]

@@ -18,10 +18,8 @@ venv/
 build/
 dist/
 *.egg-info/
-docs/
 # --- VSCode ---
 .vscode/*
-!.vscode/settings.json
 
 # --- OS files ---
 .DS_Store
